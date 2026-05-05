@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haridoss D Portfolio</title>
+
+<style>
+/* BODY */
+body{
+    background: linear-gradient(135deg,#0f0f0f,#1c1c1c);
+    color:#fff;
+}
+
+/* NAVBAR */
+nav{
+    color: #ff2e63;
+    display:flex;
+    justify-content:space-between;
+    padding:20px 50px;
+    background:rgba(0,0,0,0.7);
+}
+
+nav h2{
+    color:#ff2e63;
+}
+
+nav a{
+    margin-left:20px;
+    color:white;
+    text-decoration:none;
+}
+
+nav a:hover{
+    color:#00f7ff;
+}
+
+/*HOME */
+.HOME{
+    display:flex;
+    align-items:center;
+    justify-content:space-around;
+    padding:50px;
+}
+
+/* HOME IMAGE */
+.HOME img{
+    width:350px;
+    /* radius of eage */
+    border-radius:30px;
+    /* img rotating radiation ; */
+    transform:rotate(-4deg);
+    /* background red  shadow */
+    box-shadow:0 20px 40px rgba(255,0,85,0.5);
+    /* rodating time */
+    transition:0.5s;
+}
+/* Image shack contatnt using Hover*/
+.HOME img:hover{
+    transform:rotate(0deg) scale(1.05);
+}
+
+/* TEXT */
+.content{
+    max-width:500px;
+}
+
+.content h1 span{
+    color:#e31196;
+}
+
+.content h2{
+    /*I'm Full Stock Developer*/
+    margin:10px 0;
+    color:#1cc2c8;
+}
+
+/* SKILLS */
+.skills{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.skills span{
+    background:#00f7ff;
+    color:black;
+    padding:10px 20px;
+    border-radius:20px;
+}
+
+/* PROJECTS */
+.project{
+    margin:25px 0;
+    padding:30px;
+    border-left:4px solid #ff2e63;
+}
+
+/* CONTACT */
+form{
+    
+    max-width:400px;
+    
+}
+form button{
+ padding:10px 20px;
+    border:none;
+    border-radius:25px;
+    margin-right:10px;
+    cursor:pointer;
+    background:#ff2e63;
+    color:white;
+}
+
+input,textarea{
+    width:100%;
+    margin:10px 0;
+    padding:10px;
+    border:none;
+    border-radius:5px;
+}
+
+/* FOOTER */
+footer{
+    color: #cde213;
+    text-align:center;
+    padding:20px;
+    background:black;
+}
+
+
+</style>
+</head>
+
+<body>
+    <fieldset>
+            <legend><h2>---- USING CSS & HTML </h2></legend>
+
+<!-- NAVBAR -->
+<nav>
+    <h1>Haridoss D </h1>
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- HOME -->
+<div class="HOME">
+    <img src="D:\HTML\ASSINGMENT\ASSINGMENT 3\my photo.jpeg">
+
+    <div class="content">
+        <h1>Hi, I'm <span>Haridoss D</span></h1>
+        <h2>I'm Full Stock Developer</h2>
+        <p>I Try to Create The Uniqe webside .</p>
+
+    </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Me</h2>
+    <!-- use div so the paragrap splited on next line-->
+    <p>Hi, I’m Haridoss D, a passionate and motivated Full Stack Developer with a strong interest in building modern and user-friendly web applications.
+         I enjoy turning ideas into real-world projects using clean and efficient code.
+
+    <Div>I have knowledge in technologies like HTML, CSS, JavaScript, and Java, and I’m continuously improving my skills by learning new tools and frameworks.
+    I’m especially interested in frontend design and creating visually appealing, responsive websites..</Div></p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Java</span>
+        <span>JavaScript</span>
+        <span>Selenium</span>
+        <span>TestNg</span>
+        <span>Maven</span>
+        <span>Jira</span>
+        <span>Api</span>
+
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project 1">
+        <h2>Hospital Management System</h2>
+        <p>Automation testing for Hospital Management Systems (HMS) involves using AI-powered tools and frameworks to validate patient records, appointment scheduling, billing, and pharmacy inventory.
+            It ensures HIPAA/NABH compliance, improves accuracy, and reduces manual effort by testing modules like OPD registration, lab reports, and doctor dashboards.</p>
+
+     </div>
+
+     <div class="project 2">
+        <h2>Technical Support Team</h2>
+        <p>Provide technical support for ERP system users via phone, email, and in-person. Diagnose and troubleshoot system issues, logging and resolving support tickets.
+            Monitor system performance and conduct regular maintenance to ensure efficiency.
+            Assist in system upgrades, patches, and overall optimization</p>
+    </div>
+
+   <div class="project 3">
+        <h2>Portfolio Website</h2>
+        <p>Creating a portfolio website from scratch is a fantastic way to showcase your identity and technical skills. 
+            Below is a clean, modern structure and the core content you'll need to build one using only HTML and CSS.</p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact</h2>
+
+    <form>
+        <input type="text" placeholder="Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="tel" maxlength="10" pattern="[0-9]{10}" name="phone" value="" placeholder="Phone No" required>
+        <textarea placeholder="Message" required></textarea>
+        <button class="primary">Send</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p> Thank you By Haridoss D</p>
+</footer>
+</body>
+</html>
